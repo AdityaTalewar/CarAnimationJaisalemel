@@ -1,0 +1,6 @@
+{
+  "name": "Jaisalmer Registan",
+  "description": "Photorealistic 3D off-road desert driving sandbox in the Sam Sand Dunes of Jaisalmer with real-time terrain deformation, suspension physics, procedural HDRI evening lighting, dust particles, and video capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
